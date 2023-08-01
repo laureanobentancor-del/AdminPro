@@ -1,0 +1,137 @@
+        [33mcommit 628bb1af5c4cd05760772aa1b969a8b4bb65ff8a[m[33m ([m[1;36mHEAD -> [m[1;32mmaster[m[33m)[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Mon Feb 20 17:09:27 2023 -0300
+
+    Primer Commit
+
+[33mcommit c80ede0c490d9045786920cc11db8f06ef70f843[m[33m ([m[1;31morigin/master[m[33m)[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Sun Oct 2 07:40:44 2022 -0300
+
+    Comunicacion entre componentes progress
+
+[33mcommit 541669800279ffc0f8f76cb907c3ee024d1a00d2[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Fri Sep 30 09:07:17 2022 -0300
+
+    ProgressBar
+
+[33mcommit 638d007e06bb0af8d2e2ceba93f78528d304de23[m[33m ([m[1;33mtag: v1.5.0[m[33m)[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Tue Sep 27 10:46:16 2022 -0300
+
+    Rutas Listas
+
+[33mcommit 357372b4bec644030245f8b557756aa529d28848[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Mon Sep 26 21:06:14 2022 -0300
+
+    Nuevos Modulos Encapsulado de rutas
+
+[33mcommit c12311bc8ea68bf410dbc8b7e97c417ab63201a5[m[33m ([m[1;33mtag: v-1.0.0[m[33m)[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Mon Sep 26 17:51:30 2022 -0300
+
+    Diseño Template 404 notFound
+
+[33mcommit 809d430fa5109c7993a0dbc38816c9b557bc508a[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Mon Sep 26 13:19:18 2022 -0300
+
+    primer template login
+
+[33mcommit da98788408be1f1014b3806559df311e19862813[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Sun Sep 25 21:47:00 2022 -0300
+
+    Primera parte del template
+
+[33mcommit ce4581476590c69fb9f95d30557b6fe03d4069d0[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Wed Sep 21 13:17:41 2022 -0300
+
+    GUARDADO
+
+[33mcommit c61a47fd7d1c8537140a8b6e6c25be8f5153b966[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Wed Sep 21 13:16:15 2022 -0300
+
+    guargado de proyecto
+
+[33mcommit 34b7ce2ffa53dd6fa2cda28ba50eb54aa6f8a0c7[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Tue May 17 16:18:27 2022 -0300
+
+    se agrga la Funcionalidad Agregar Modificar y Eliminar
+
+[33mcommit 63db788fa9a49fc8b296c9a4437311682c7ea381[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Thu May 12 05:31:03 2022 -0300
+
+    Se agrego la funcionalidad de Agregar Ciente y Limpiza de campos del formulario asi como tambien que cierre la ventana modal
+
+[33mcommit 61dc44f4dd67799cc87fb9f2ba5e38ee14bd202d[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Thu May 12 04:40:29 2022 -0300
+
+    creacion de ventana modal y validacion de formularios
+
+[33mcommit 527d51721387f341c83ac0f4b174e10577787206[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Fri Feb 11 21:49:25 2022 -0300
+
+    creacion de ventana modal con htkml y bootstrap
+
+[33mcommit 2db72d90a13d2ed493fb247dceeec6b142dec0cd[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Mon Jan 17 23:03:02 2022 -0300
+
+    contador de clientes y total saldo
+
+[33mcommit 1f06851d19a86f030b90551d1be965d917de9f12[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Mon Jan 17 10:44:33 2022 -0300
+
+    Modificacion de thml creacion de boton Agegar Clientes con Bootstrap y tabla con clentes taaidos de la base de datos
+
+[33mcommit 1d27ace5d75ef961eed36e46644612bd29df6c13[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Sun Jan 16 19:20:37 2022 -0300
+
+    creacion de servicio de Clientes para la comunicacion de la base de datos
+
+[33mcommit 8634da19396c04d8d4d2d0c62650471ef4b17bdd[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Sun Jan 16 16:17:38 2022 -0300
+
+    istalacion de firebase congiguracion de Modulos
+
+[33mcommit 95a6f2fe65c2055e6d226f47783b572ac3047e05[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Sat Jan 15 19:42:12 2022 -0300
+
+    Creacion de Compnentes y routing
+
+[33mcommit cc6f52444b27db2e1376c34dece11e3ec191a9fa[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Thu Jan 13 20:48:40 2022 -0300
+
+    App ya tiene integrado Bootstrap 5 y sus Dependencias correspondientes
+
+[33mcommit 57d4d277c440d93a8ca66bd1523ca3f7e66deb5a[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Thu Jan 13 09:49:19 2022 -0300
+
+    creacion de app con ng new
+
+[33mcommit 05b7beffb8e5e23d1914104c2bd258789cc87945[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Sat Dec 11 10:42:28 2021 -0300
+
+    " Guardando Ultimos cambios"
+
+[33mcommit e43c140d677c6bc8fbe464ad1f42bec115b572c1[m
+Author: usuario <laureano.bentancor@gmail.com>
+Date:   Sat Dec 11 10:41:17 2021 -0300
+
+    ("Lista de Personas Angular")
