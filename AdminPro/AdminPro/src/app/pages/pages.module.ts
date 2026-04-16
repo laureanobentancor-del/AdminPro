@@ -7,6 +7,7 @@ import { CommonModule } from '@angular/common';
 import { DashboardComponent } from './dashboard/dashboard.component';
 import { SharedModule } from '../shared/shared.module';
 import { FormsModule } from '@angular/forms';
+import { ComponentModule } from '../component/component.module';
 
 
 
@@ -27,7 +28,8 @@ import { FormsModule } from '@angular/forms';
     CommonModule,
     SharedModule,
     RouterModule,
-    FormsModule
+    FormsModule,
+    ComponentModule
   ]
 })
 export class PagesModule { }

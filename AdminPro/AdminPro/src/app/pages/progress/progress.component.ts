@@ -1,4 +1,5 @@
-import { Component} from '@angular/core';
+import { Component } from '@angular/core';
+
 
 @Component({
   selector: 'app-progress',
@@ -7,25 +8,17 @@ import { Component} from '@angular/core';
 })
 export class ProgressComponent {
 
-  progreso: number = 95;
+  progreso1: number = 40;
 
-  get getPorcentaje() {
-    return `${this.progreso}%`;
+  progreso2: number = 20;
+
+  get getprogreso1() {
+    return `${this.progreso1}$%`;
   }
 
-  cambiarValor(valor: number) {
-
-     this.progreso = this.progreso + valor;
-
-    if (this.progreso >= 100 && valor >= 0) {
-      return this.progreso = 100;
-    }
-
-    if (this.progreso <= 0 && valor < 0) {
-      return this.progreso = 0;
-    }
-
-
-
+  get getprogreso2() {
+    return `${this.progreso2}$%`;
   }
+
+
 }

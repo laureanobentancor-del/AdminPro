@@ -6,7 +6,8 @@ import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { NopagefoundComponent } from './nopagefound/nopagefound.component';
 import { AuthModule } from './auth/auth.module';
-;
+
+
 
 
 
@@ -15,6 +16,8 @@ import { AuthModule } from './auth/auth.module';
   declarations: [
     AppComponent,
     NopagefoundComponent,
+
+
 
 
   ],
